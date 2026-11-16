@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="theme-color" content="#f4f3ef"/>
-<title>Today · Fri 13 Nov</title>
+<title>Today · Mon 16 Nov</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body { margin: 0; padding: max(16px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
@@ -38,13 +38,13 @@
 </style>
 </head>
 <body>
-  <h1>Today · Fri 13 Nov</h1>
-  <div class="quiet">Two sends · open day</div>
+  <h1>Today · Mon 16 Nov</h1>
+  <div class="quiet">Two sends · art class tonight</div>
 
   <div class="card">
     <div class="head">What have I got on today?</div>
     <div class="slot">
-      <div class="what">Nothing fixed today</div>
+      <div class="time">17:15</div><div class="what">Leave for art class</div></div><div class="slot"><div class="time">18:30–21:15</div><div class="what">Art class</div>
     </div>
   </div>
 
@@ -54,7 +54,7 @@
       <div class="row"><div class="tick"></div><div class="left">
         <div class="time">10:45–11:00</div>
         <div class="title">Email Benjamin re house quote</div>
-        <div class="step">First: open the 13 Oct Alfred card · press Send (day 24)</div>
+        <div class="step">First: open the 13 Oct Alfred card · press Send (day 27)</div>
       </div></div>
     </button>
     <button type="button" class="job" data-id="chris-railing" aria-pressed="false">
@@ -69,6 +69,10 @@
   <div class="card">
     <div class="head">Coming up</div>
     <div class="slot">
+      <div class="time">Tue 17 Nov · 13:00</div>
+      <div class="what">Personal</div>
+    </div>
+    <div class="slot">
       <div class="time">Sun 22 Nov</div>
       <div class="what">Race day</div>
     </div>
@@ -76,7 +80,7 @@
 
 <script>
 (function(){
-  var KEY = "ed-today-2026-11-13-v1";
+  var KEY = "ed-today-2026-11-16-v1";
   var jobs = [].slice.call(document.querySelectorAll(".job"));
   var progress = document.getElementById("progress");
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)||"{}"); } catch(e){ return {}; } }
