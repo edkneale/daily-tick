@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="theme-color" content="#f4f3ef"/>
-<title>Today · Thu 17 Dec</title>
+<title>Today · Fri 18 Dec</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body { margin: 0; padding: max(16px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
@@ -39,20 +39,27 @@
 </head>
 
 <body>
-  <h1>Today · Thu 17 Dec</h1>
-  <div class="quiet">Nothing fixed today</div>
+  <h1>Today · Fri 18 Dec</h1>
+  <div class="quiet">One fixed item today</div>
 
   <div class="card">
     <div class="head">What have I got on today?</div>
     <div class="slot">
-      <div class="what">Nothing fixed today</div>
+      <div class="time">10:00</div>
+      <div class="what">Hair appointment (out)</div>
     </div>
   </div>
 
   <div class="card">
     <div class="head">What do I need to do today?</div>
-    <div class="slot">
-      <div class="what">No tick list set</div>
+    <div class="job" onclick="this.classList.toggle('done')">
+      <div class="row">
+        <div class="tick"></div>
+        <div class="left">
+          <div class="title">Reply re appointment</div>
+          <div class="step">First: open Thursday's email · say a date and time, or that the new year works</div>
+        </div>
+      </div>
     </div>
   </div>
 </body>
